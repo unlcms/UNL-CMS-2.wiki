@@ -1,0 +1,1 @@
+http://www.gizra.com/content/og8-development-mindset/
