@@ -1,6 +1,7 @@
 https://www.drewbolles.com/2016/01/14/better-hero-banners-with-entities-drupal-8/
 
 A simple template looks like:
+
     <div class="wdn-band wdn-band-neutral-seperator wdn-light-neutral-band"{{ attributes }}>
       <div class="wdn-inner-wrapper">
         <blockquote class="wdn-quote">
