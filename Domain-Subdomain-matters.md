@@ -8,3 +8,6 @@ https://www.drupal.org/project/domain
 
 Other:
 https://github.com/ejanus/og_domain_access
+
+Case Studies:
+http://www.bluespark.com/blog/architecting-multi-country-site-drupal-7
