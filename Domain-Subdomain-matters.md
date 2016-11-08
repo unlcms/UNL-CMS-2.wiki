@@ -1,5 +1,6 @@
-# Subdomain is lightweight  
- - Tested and works for Drupal 7
+# Subdomain
+ - lightweight
+ - Tested with unlcms and works for Drupal 7
  - http://cgit.drupalcode.org/subdomain/tree/README.txt
 
 # Domain Access
