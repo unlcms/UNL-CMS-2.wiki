@@ -1,5 +1,7 @@
 # Setting up Varnish for local development
 
+We'll run varnish on :80 and apache on :8080
+
 1. Run:
  ```
 brew install varnish
