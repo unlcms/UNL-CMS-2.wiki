@@ -34,39 +34,38 @@ acl purge {
 }
 
 sub vcl_recv {
-	# Only allow PURGE requests from IP addresses in the 'purge' ACL.
-	if (req.method == "PURGE") {
-        	if (!client.ip ~ purge) {
-            		return (synth(405, "Not allowed."));
-        	}
-        	return (purge);
-    	}
+  # Only allow PURGE requests from IP addresses in the 'purge' ACL.
+  if (req.method == "PURGE") {
+    if (!client.ip ~ purge) {
+      return (synth(405, "Not allowed."));
+    }
+    return (purge);
+  }
 
-	# Only allow BAN requests from IP addresses in the 'purge' ACL.
-    	if (req.method == "BAN") {
-        	# Same ACL check as above:
-        	if (!client.ip ~ purge) {
-            	return (synth(403, "Not allowed."));
-        	}
+  # Only allow BAN requests from IP addresses in the 'purge' ACL.
+  if (req.method == "BAN") {
+   	# Same ACL check as above:
+    if (!client.ip ~ purge) {
+      return (synth(403, "Not allowed."));
+    }
 
-        	# Logic for the ban, using the Cache-Tags header. For more info
-        	# see https://github.com/geerlingguy/drupal-vm/issues/397.
-        	if (req.http.Cache-Tags) {
-            		ban("obj.http.Cache-Tags ~ " + req.http.Cache-Tags);
-        	}
-        	else {
-            		return (synth(403, "Cache-Tags header missing."));
-        	}
+    # Logic for the ban, using the Cache-Tags header. For more info
+    # see https://github.com/geerlingguy/drupal-vm/issues/397.
+    if (req.http.Cache-Tags) {
+      ban("obj.http.Cache-Tags ~ " + req.http.Cache-Tags);
+    }
+    else {
+      return (synth(403, "Cache-Tags header missing."));
+    }
 
-        	# Throw a synthetic page so the request won't go to the backend.
-        	return (synth(200, "Ban added."));
-    	}
+    # Throw a synthetic page so the request won't go to the backend.
+    return (synth(200, "Ban added."));
+  }
 }
 
 sub vcl_backend_response {
-	set beresp.http.X-Url = bereq.url;
-    	set beresp.http.X-Host = bereq.http.host;
-}
+  set beresp.http.X-Url = bereq.url;
+  set beresp.http.X-Host = bereq.http.host;}
 ```
 
 Notes:
