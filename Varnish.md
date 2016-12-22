@@ -7,7 +7,7 @@ We'll run varnish on :80 and apache on :8080
 brew install varnish
 ```
 
-2. Copy https://git.unl.edu/tsteiner2/unl-cms-varnish-config/blob/master/unlcms.vcl to /usr/local/etc/varnish/unlcms.vcl and change the ports on at the top to:
+2. Copy https://git.unl.edu/tsteiner2/unl-cms-varnish-config/blob/master/unlcms.vcl to /usr/local/etc/varnish/unlcms.vcl and change the port on at the top to 8080:
 
  ```
 vcl 4.0;
@@ -20,11 +20,6 @@ backend default {
         .connect_timeout = 600s;
         .first_byte_timeout = 600s;
         .between_bytes_timeout = 600s;
-}
-
-backend static {
-        .host = "127.0.0.1";
-        .port = "80";
 }
 ```
 
