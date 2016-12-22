@@ -65,8 +65,21 @@ sub vcl_recv {
 
 sub vcl_backend_response {
   set beresp.http.X-Url = bereq.url;
-  set beresp.http.X-Host = bereq.http.host;}
+  set beresp.http.X-Host = bereq.http.host;
+}
 ```
+
+4. edit apache conf and change it to:
+ ```
+Listen 8080
+```
+
+5. Run in the foreground:
+ ```
+sudo /usr/local/sbin/varnishd -n /usr/local/var/varnish -f /usr/local/etc/varnish/unlcms.vcl -s malloc,1G -T 127.0.0.1:2000 -a 0.0.0.0:80 -F
+```
+
+6. Enjoy
 
 Notes:
 * https://github.com/unlcms/UNL-CMS-2/pull/28
