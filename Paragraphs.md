@@ -1,3 +1,17 @@
+General boilerplate:
+
+```
+{% extends "paragraph.html.twig" %}
+
+{% block content %}
+<div {{ attributes.addClass('my-class-im-adding').addClass(classes) }}>
+  This is where the HTML goes along with the fields like {{ content.field_example1 }} and {{ content.field_example2 }}
+</div>
+{% endblock %}
+```
+
+
+
 Sample of WDN quote:
 
 ```
