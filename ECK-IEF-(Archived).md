@@ -1,4 +1,4 @@
-# We've replaced ECK/IEF with Paragraphs
+## We've replaced ECK/IEF with Paragraphs
 
 https://www.drewbolles.com/2016/01/14/better-hero-banners-with-entities-drupal-8/
 
