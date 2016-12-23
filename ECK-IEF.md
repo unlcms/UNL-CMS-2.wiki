@@ -1,3 +1,5 @@
+# We've replaced ECK/IEF with Paragraphs
+
 https://www.drewbolles.com/2016/01/14/better-hero-banners-with-entities-drupal-8/
 
 A simple template looks like: eck-entity--band--quote.html.twig
