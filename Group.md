@@ -1,6 +1,6 @@
 Example of getting the current Group:
 
-``
+```
   // If we're on a Group entity page.
   $group_route_context = \Drupal::service('group.group_route_context');
   $contexts = $group_route_context->getRuntimeContexts(['group']);
@@ -14,4 +14,4 @@ Example of getting the current Group:
       $group = $group_content->getGroup();
     }
 }
-``
+```
