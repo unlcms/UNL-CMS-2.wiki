@@ -7,11 +7,12 @@ Example of getting the current Group:
   $group = $contexts['group']->getContextValue();
 
   // If we're on a Node entity page.
+  use Drupal\group\Entity\GroupContent;
   $node = \Drupal::request()->attributes->get('node');
   if ($node) {
     $group_content_array = GroupContent::loadByEntity($node);
     foreach ($group_content_array as $group_content) {
       $group = $group_content->getGroup();
     }
-}
+  }
 ```
