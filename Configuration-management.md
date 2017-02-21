@@ -9,3 +9,12 @@ https://www.drupal.org/node/2416545
 
 Configuration Read-only mode module to prevent config changes to production
 https://www.drupal.org/project/config_readonly
+
+
+##Environment specific config files
+
+`git update-index --assume-unchanged [<file> ...]`
+
+List all the files that are flagged:
+
+`git ls-files -v | grep '^[[:lower:]]'`
