@@ -10,6 +10,9 @@ https://www.drupal.org/node/2416545
 Configuration Read-only mode module to prevent config changes to production
 https://www.drupal.org/project/config_readonly
 
+Exclude config from configuration management in Drupal 8 
+http://geertvd.github.io/post/exclude-config-from-cmi-in-d8/
+
 
 ##Environment specific config files
 
