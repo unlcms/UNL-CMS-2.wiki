@@ -31,3 +31,8 @@ Sample of WDN quote:
 {% endblock %}
 ```
 
+
+
+
+Building a layout system for Paragraphs
+https://www.previousnext.com.au/blog/building-layout-system-paragraphs
