@@ -13,6 +13,9 @@ https://www.drupal.org/project/config_readonly
 Exclude config from configuration management in Drupal 8 
 http://geertvd.github.io/post/exclude-config-from-cmi-in-d8/
 
+Advanced Drupal 8 Configuration Management (CMI) Workflows
+https://blog.liip.ch/archive/2017/04/07/advanced-drupal-8-cmi-workflows.html
+
 
 ##Environment specific config files
 
