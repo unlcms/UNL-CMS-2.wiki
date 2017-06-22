@@ -1,12 +1,14 @@
+### Rendering a single External Entity field
+
 ```
 <ul>
   {% for i, value in node.field_my_unl_id.entity.field_knowledge_papers %}
     <li>{{ node.field_my_unl_id.entity.field_knowledge_papers[i].value }}</li>
   {% endfor %}
-  </ul>
+</ul>
 ```
 ```
-{{  node.field_my_unl_id.entity.field_knowledge_papers.view({ 'label': 'hidden' }) }}
+{{  node.field_my_unl_id.entity.field_knowledge_papers.view({'label':'hidden'}) }}
 ```
 
 
