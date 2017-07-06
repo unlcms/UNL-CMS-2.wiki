@@ -16,3 +16,11 @@ Example of getting the current Group:
     }
   }
 ```
+
+
+Load Group By Id
+```
+$id = 3;
+
+$group_entity = \Drupal::entityTypeManager()->getStorage('group')->load($id);
+```
