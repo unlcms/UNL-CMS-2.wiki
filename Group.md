@@ -24,3 +24,6 @@ $id = 3;
 
 $group_entity = \Drupal::entityTypeManager()->getStorage('group')->load($id);
 ```
+
+Adding node to Group from regular node creation form (/node/add/article, for instance)
+https://www.drupal.org/node/2772975
