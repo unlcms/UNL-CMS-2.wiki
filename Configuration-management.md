@@ -1,5 +1,7 @@
 We're using https://www.drupal.org/project/config_installer to create a dev site based on main config in the repo since https://www.drupal.org/node/1613424 (Allow a site to be installed from existing configuration) is not ready yet
 
+Using Configuration Split to have dev-only configuration in Drupal 8
+https://www.advomatic.com/blog/using-configuration-split-to-have-dev-only-configuration-in-drupal-8
 
 Git workflow for managing Drupal 8 configuration
 http://nuvole.org/blog/2014/aug/20/git-workflow-managing-drupal-8-configuration
