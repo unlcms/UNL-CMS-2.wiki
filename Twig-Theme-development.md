@@ -10,7 +10,7 @@
 ```
 {{  node.field_my_unl_id.entity.field_knowledge_papers.view({'label':'hidden'}) }}
 ```
-### Obtaining file URI for a file field
+### Outputting file URI for a file field
 *From within a node template
 ```
 {{file_url(node.field_funding_application_form.entity.fileuri)}}
@@ -20,6 +20,11 @@
 {{ file_url(element.0['#file'].fileuri) }}
 ```
 file_url() provides the relative path for the file uri otherwise it gives something like this public://file.txt
+
+### Outputting URL of a link/taxonomy field 
+```
+{{ content.field_name.0["#url"] }}
+```
 
 ### Debugging
 
