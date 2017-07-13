@@ -36,3 +36,6 @@ Sample of WDN quote:
 
 Building a layout system for Paragraphs
 https://www.previousnext.com.au/blog/building-layout-system-paragraphs
+
+[D8] Responsive Paragraphs with Materialize
+http://br0wn.net/blog/d8-responsive-paragraphs-materialize
