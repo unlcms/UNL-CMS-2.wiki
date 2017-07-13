@@ -12,14 +12,15 @@
 ```
 ### Obtaining file URI for a file field
 *From within a node template
+```
 {{file_url(node.field_funding_application_form.entity.fileuri)}}
+```
 *From within a field template
+```
 {{ file_url(element.0['#file'].fileuri) }}
-
+```
 file_url() provides the relative path for the file uri otherwise it gives something like this public://file.txt
 
-```
-```
 ### Debugging
 
 https://www.chapterthree.com/blog/debug-drupal-8-twig-templates-twigxdebug-module
