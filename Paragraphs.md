@@ -40,3 +40,6 @@ https://www.previousnext.com.au/blog/building-layout-system-paragraphs
 [D8] Responsive Paragraphs with Materialize
 http://br0wn.net/blog/d8-responsive-paragraphs-materialize
 http://br0wn.net/blog/demo-responsive-paragraphs
+
+How to Create Powerful Container Paragraphs in Drupal 8 
+https://www.webwash.net/how-to-create-powerful-container-paragraphs-in-drupal-8/
